@@ -70,6 +70,19 @@
 
 ### 🚀 Featured Projects
 
+#### 🗂️ [AssetTrack](https://github.com/Pranavkharage/AssetTrack)
+
+**Asset tracking application**
+
+🔗 [Live Demo](https://assettrack-w0w7.onrender.com)
+
+- Built with **[backend tech]** and **[database]** to manage [what it tracks].
+- Implemented [main features, e.g. what a user can add, assign or search].
+- Added [best enhancement you made, e.g. login, roles, reports].
+- Deployed live on **Render**.
+
+`[Tech 1]` `[Tech 2]` `[Tech 3]` `Render`
+
 #### 📚 [Centralized E-Study Platform](https://github.com/Pranavkharage/Centralized-E-Study)
 
 **Full-stack student learning and interview-preparation platform** | 🏆 Government of India Copyright
