@@ -81,7 +81,7 @@
 - Added [best enhancement you made, e.g. login, roles, reports].
 - Deployed live on **Render**.
 
-`[Tech 1]` `[Tech 2]` `[Tech 3]` `Render`
+`Java` `Spring Boot` `Spring Data JPA` `Hibernate` `MySQL` `HTML` `CSS` `JavaScript` `Render`
 
 #### 📚 [Centralized E-Study Platform](https://github.com/Pranavkharage/Centralized-E-Study)
 
