@@ -24,7 +24,7 @@
 - 🧩 Interested in **Java Developer, Backend Developer, and Full-Stack Developer** opportunities.
 - 🏆 Holder of **2 Government of India copyrights** for software/project work.
 - 📄 Published research papers in **IEEE and IJCRT**.
-- 🧠 Practicing Data Structures and Algorithms — **290+ problems solved on LeetCode**.
+- 🧠 Practicing Data Structures and Algorithms — **300+ problems solved on LeetCode**.
 - 📫 **Email:** pranavkharage21@gmail.com
 
 ---
