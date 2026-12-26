@@ -1,5 +1,5 @@
-# Hi 👋, I'm **Pranav Kharage**
-**Java Full-Stack Developer** | Java • Spring Boot • React • MySQL • MongoDB
+<h1 align="center"><b>Hi 👋, I'm Pranav Kharage</b></h1>
+<h3 align="center"><b>Java Full-Stack Developer | Java • Spring Boot • React • MySQL • MongoDB</b></h3>
 <p align="center">
   <a href="https://www.linkedin.com/in/pranav-kharage-824354258/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
