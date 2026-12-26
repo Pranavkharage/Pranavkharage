@@ -76,7 +76,7 @@
 
 🔗 [Live Demo](https://assettrack-w0w7.onrender.com)
 
-- Built with **[backend tech]** and **[database]** to manage [what it tracks].
+- Built with **Spring Boot** and **MySQL** to manage companies assets.
 - Implemented [main features, e.g. what a user can add, assign or search].
 - Added [best enhancement you made, e.g. login, roles, reports].
 - Deployed live on **Render**.
