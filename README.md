@@ -1,33 +1,30 @@
-
-<h1 align="center">Hi 👋, I'm Pranav Kharage</h1>
-
-<h3 align="center">Java Full-Stack Developer | Spring Boot • React • MySQL • MongoDB</h3>
-
+Hi 👋, I'm Pranav Kharage
+Java Full-Stack Developer | Java • Spring Boot • React • MySQL • MongoDB
 <p align="center">
   <a href="https://www.linkedin.com/in/pranav-kharage-824354258/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:pranavkharage21@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/Pranavkharage" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://leetcode.com/u/Pranav_kharage_21/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
 </p>
 
----
+👨‍💻 About Me
+- 🎓 B.E. Computer Engineering Graduate (2026) — NMIET, Pune | CGPA: 8.98/10
+- 💻 Focused on building backend applications and full-stack web solutions using Java, Spring Boot, React, and SQL/NoSQL databases.
+- ⚙️ Interested in Java Backend Developer, Java Developer, and Full-Stack Developer opportunities.
+- 🔐 Experienced in building REST APIs, authentication systems, database integrations, and layered application architecture.
+- 🏆 Holder of 2 Government of India copyrights for software/project work.
+- 📄 Published research papers in IEEE and IJCRT.
+- 🧠 Solved 310+ problems on LeetCode, practicing Data Structures and Algorithms.
+- 📫 Email: pranavkharage21@gmail.com
 
-### 👨‍💻 About Me
-
-- 🎓 **B.E. Computer Engineering, 2026** — NMIET, Pune | **CGPA: 8.98**
-- 💻 Focused on building backend applications and full-stack web solutions using **Java, Spring Boot, React, and SQL/NoSQL databases**.
-- 🧩 Interested in **Java Developer, Backend Developer, and Full-Stack Developer** opportunities.
-- 🏆 Holder of **2 Government of India copyrights** for software/project work.
-- 📄 Published research papers in **IEEE and IJCRT**.
-- 🧠 Practicing Data Structures and Algorithms — **300+ problems solved on LeetCode**.
-- 📫 **Email:** pranavkharage21@gmail.com
-
----
 
 ### 🛠️ Tech Stack
 
@@ -68,77 +65,54 @@
 
 ---
 
-### 🚀 Featured Projects
+🚀 Featured Projects
+🗂️ AssetTrack – IT Asset Management System
+Full-Stack IT Asset Management Application
+🔗 Live Demo
+- Developed a layered full-stack application using Java 21, Spring Boot, React.js, and MySQL.
+- Implemented authentication and role-based authorization using Spring Security and JWT with ADMIN and EMPLOYEE roles.
+- Built asset and employee management modules with asset assignment and return workflows.
+- Implemented warranty tracking with alerts for assets approaching warranty expiry within 30 days.
+- Added maintenance management with Pending, In Progress, and Completed statuses.
+- Developed dashboard and reporting functionality for asset tracking and management.
+Java 21 Spring Boot Spring Security JWT Spring Data JPA Hibernate MySQL React.js JavaScript CSS
 
-#### 🗂️ [AssetTrack](https://github.com/Pranavkharage/AssetTrack)
+📚 Centralized E-Study Platform
+Full-Stack Learning and Interview Preparation Platform | 🏆 Government of India Copyright
+🔗 Live Demo
+- Developed a full-stack learning platform using Spring Boot, React, and JavaScript.
+- Implemented a hybrid database architecture using TiDB Cloud (MySQL-compatible) for relational user data and MongoDB Atlas for subjects and learning content.
+- Integrated user registration, login, and authentication functionality.
+- Organized 50+ study topics covering OOP, DSA, Operating Systems, Computer Networks, and DBMS.
+- Implemented subject-wise learning content, quizzes, quiz attempts, and progress tracking.
+- Built an administrator panel to manage users and educational content.
+- Used startup data seeding to populate MongoDB with learning resources.
+Java Spring Boot Spring Security React.js JavaScript TiDB MongoDB Atlas REST APIs Maven Render
 
-**Asset tracking application**
+💰 Smart Expense Analyzer & Budget Tracker
+Spring Boot REST API for Expense and Budget Management
+- Built a RESTful backend application using Java, Spring Boot, Spring Data JPA, and MySQL.
+- Developed CRUD operations for expense and budget management.
+- Designed a normalized relational database schema.
+- Implemented monthly and category-wise expense tracking.
+- Developed 9 REST API endpoints and tested them using Postman.
+- Used Hibernate ORM for object-relational database mapping.
+Java Spring Boot REST APIs Spring Data JPA Hibernate MySQL Postman Maven
 
-🔗 [Live Demo](https://assettrack-w0w7.onrender.com)
+🏆 Achievements & Publications
+- 🏅 Government of India Copyright — Centralized E-Study Platform.
+- 🏅 Government of India Copyright — Solar Helmet.
+- 📄 IEEE Published Research Paper — SkillSpectrum AI: Redefining Interview Intelligence with Real-Time Performance Insights.
+- 📄 IJCRT Published Research Paper — Impact of Big Data and Predictive Analytics on Business Decision Making.
+- 🎓 CGPA: 8.98/10 — B.E. Computer Engineering, NMIET Pune.
+- 💡 310+ LeetCode Problems Solved — Data Structures and Algorithms.
 
-- Built with **Spring Boot** and **MySQL** to manage companies assets.
-- Implemented [main features, e.g. what a user can add, assign or search].
-- Added [best enhancement you made, e.g. login, roles, reports].
-- Deployed live on **Render**.
+📜 Certifications
+- The Java Language — Coursera
+- Java Programming — Great Learning
+- AWS Cloud Practitioner Essentials — Amazon Web Services
 
-`Java` `Spring Boot` `Spring Data JPA` `Hibernate` `MySQL` `HTML` `CSS` `JavaScript` `Render`
-
-#### 📚 [Centralized E-Study Platform](https://github.com/Pranavkharage/Centralized-E-Study)
-
-**Full-stack student learning and interview-preparation platform** | 🏆 Government of India Copyright
-
-🔗 [Live Demo](https://centralized-e-study.onrender.com)
-
-- Developed with **Spring Boot**, **MySQL**, and **MongoDB** using a hybrid database approach.
-- Used **Spring Data JPA and Hibernate** for relational user/authentication data, and **MongoDB** for learning content.
-- Organized **50+ study topics** across OOP, DSA, Operating Systems, Computer Networks, and DBMS.
-- Built a browser-based flow covering login, dashboard, subject content, theory, code examples, and Q&A.
-- Added startup data seeding to populate MongoDB with learning content.
-
-`Java` `Spring Boot` `Spring Data JPA` `Spring Data MongoDB` `Hibernate` `MySQL` `MongoDB` `HTML` `CSS` `JavaScript` `Render`
-
----
-
-#### 💰 [Smart Expense Analyzer & Budget Tracker](https://github.com/Pranavkharage/Smart-Expense-Analyzer-Budget-Tracker)
-
-**REST API for personal expense and budget management**
-
-- Built RESTful CRUD functionality using **Java, Spring Boot, Spring Data JPA, and MySQL**.
-- Implemented expense and budget management with monthly, category-wise spending reports.
-- Added budget-threshold alerts and per-user data isolation.
-- Tested all **9 REST API endpoints** using Postman.
-- Used Hibernate ORM for Java object-to-relational database mapping.
-
-`Java` `Spring Boot` `REST APIs` `Spring Data JPA` `Hibernate` `MySQL` `Postman` `Maven`
-
----
-
-### 🏆 Achievements & Publications
-
-- 🏅 **Government of India Copyright** — Centralized E-Study Platform.
-- 🏅 **Government of India Copyright** — Solar Helmet.
-- 📄 **IEEE Published Research Paper** — *"SkillSpectrum AI: Redefining Interview Intelligence with Real-Time Performance Insights."*
-- 📄 **IJCRT Published Research Paper** — *"Impact of Big Data and Predictive Analytics on Business Decision Making."*
-- 🎓 **CGPA: 8.98/10** — B.E. Computer Engineering, NMIET Pune.
-- 💡 **290+ LeetCode problems solved** — Data Structures and Algorithms practice.
-
----
-
-### 📜 Certifications
-
-- The Java Language — **Coursera**
-- Java Programming — **Great Learning**
-- AWS Cloud Practitioner Essentials — **Amazon Web Services**
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pranavkharage&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavkharage&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pranavkharage&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">⭐ If you find my projects useful, consider giving them a star!</p>
+📊 GitHub Statistics
+<p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=Pranavkharage&show_icons=true&theme=tokyonight&hide_border=true" width="48%" alt="GitHub statistics"/>   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavkharage&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Most used languages"/> </p>
+<p align="center">   <img src="https://komarev.com/ghpvc/?username=Pranavkharage&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/> </p>
+<p align="center">   ⭐ If you find my projects useful, consider giving them a star! </p>
